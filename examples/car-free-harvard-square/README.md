@@ -2,11 +2,12 @@
 
 **A traffic scenario to discuss, not a City plan.** Draft, December 25, 2026.
 
-Could the middle of Harvard Square close to cars, and could the streets around it cope? A first-pass model built from public data suggests **rerouting may be possible, but at least three constraints need to be addressed first**. The full-area option with buses in the tunnel is estimated to add 2.6–2.9 minutes of network-wide driving time per diverted vehicle (including delay to other drivers), not a measured delay for each individual driver.
+Could the middle of Harvard Square close to cars, and could the streets around it cope? A first-pass model built from public data suggests **rerouting may be possible, but at least four constraints need to be addressed first**. The full-area option with buses in the tunnel is estimated to add 2.6–2.9 minutes of network-wide driving time per diverted vehicle (including delay to other drivers), not a measured delay for each individual driver.
 
 1. **Rework the turnaround beside the Old Burying Ground.** It would have to carry about 1,235 vehicles in the morning peak hour. The busiest hour the City's sensor recorded there this fall was 968.
 2. **Send the last southbound buses through the MBTA tunnel** that already runs under the Square.
 3. **Protect the small streets west of the Square,** Hawthorn Street above all.
+4. **Resolve the state-numbered route and freight network.** The closure intersects Route 2A and the posted JFK Street truck corridor; a lawful replacement must be identified and approved before implementation.
 
 This is good enough to help decide what to test. It is not good enough to decide what to build.
 
@@ -26,7 +27,7 @@ The turnaround itself has to stay open. It feeds the eastbound Cambridge Street 
 
 ## Where the cars go
 
-The model estimates that about 1,400 to 1,900 vehicles pass through the Square in a peak hour today. The model sends most of them to Memorial Drive, Mason Street, Quincy Street and Broadway.
+The model estimates that about 1,400 to 1,900 vehicles pass through the Square in a peak hour today. The model sends most of them to Memorial Drive, Mason Street, Quincy Street and Broadway. This is a general-traffic estimate, not a truck assignment. Memorial Drive is not available to commercial trucks; see the separate freight constraint below.
 
 | Weekday morning peak, vehicles per hour in one direction | Today | Scenario | Rough limit | |
 | --- | ---: | ---: | ---: | --- |
@@ -38,6 +39,16 @@ The model estimates that about 1,400 to 1,900 vehicles pass through the Square i
 | Memorial Drive west of JFK Street, northbound | 415 | 675 | 1,700 | Has room |
 
 The limits are rules of thumb, not signal studies. [All streets, both peaks and the other options](flows.csv).
+
+## Where the trucks go (unresolved)
+
+The proposed closure crosses both directions of **Massachusetts Route 2A**, including city-maintained segments of Massachusetts Avenue, Peabody Street and Brattle Street, as recorded in the [MassDOT road inventory](https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/MassDOTRoads_gdb/FeatureServer/0). JFK Street is also a [posted Cambridge truck route](https://www.cambridgema.gov/transportation/sustainabletransportation/trucks/truckrestrictedstreetslist) connecting Harvard Square to North Harvard Street in Brighton. Local street ownership does not remove the state route designation.
+
+The [2026 Massachusetts MUTCD amendments](https://www.mass.gov/doc/massachusetts-amendments-to-the-11th-edition-of-the-manual-on-uniform-traffic-control-devices-2026/download), section 2B.45 paragraphs 12A–12J, require MassDOT approval of heavy commercial vehicle exclusions and explicitly exclude numbered routes from the ordinary exclusion process (12H). The study requirements include classified traffic counts, a suitable alternative, roadway geometry, traffic control and enforcement; local delivery access must be considered. See also [M.G.L. c. 85, § 2](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section2).
+
+**Recommended next step:** Cambridge should work with [MassDOT Highway District 6](https://www.mass.gov/locations/highway-district-6-office) to assess a formal Route 2A realignment in both directions around the proposed pedestrian area, or another expressly approved legal mechanism. The parallel Mount Auburn segment is already part of the eastbound alignment; merely moving the route there would not resolve both directions. A replacement through-truck corridor also needs to be identified. The existing signed River Street/Western Avenue connection between the Massachusetts Turnpike and Central Square is one candidate connection to investigate for freight originating south of the river, not an approved detour for all JFK Street traffic. Continuing routes around the Square, local restrictions and capacity would need to be checked; Boston coordination may be necessary. Do **not** route commercial trucks onto Memorial Drive, Storrow Drive or Soldiers Field Road ([DCR restrictions](https://www.mass.gov/info-details/alert-for-fifa-tourists-and-travelers-on-dcr-river-road-height-restrictions)).
+
+A follow-up freight analysis should separately count and assign heavy commercial vehicles by direction and time of day; check all applicable truck and height restrictions, pavement and clearances, truck turning movements, queues and bus interactions; and provide controlled access for deliveries, utilities and emergency vehicles. A time-limited delivery window cannot substitute for a lawful through-freight alternative. No replacement alignment has been validated or approved, and the present traffic estimates do not establish truck-route feasibility.
 
 ## Where the buses go
 
@@ -58,16 +69,18 @@ This scenario covers a larger area. Its estimate for the Brattle Street block al
 
 ## A way to test it
 
-1. **Count first.** Hawthorn, Ash and Mason Streets have no recent public counts that we could find.
-2. **Try the buses.** Run the 66, 86 and 109 through the tunnel before closing anything.
-3. **Close on summer weekends,** and count the same streets again.
-4. **Consider weekdays** only if the turnaround and the small streets hold up.
+1. **Count first.** Hawthorn, Ash and Mason Streets have no recent public counts that we could find. Separate out heavy commercial vehicles and measure the existing truck corridors.
+2. **Resolve freight routing.** Consult MassDOT and Cambridge about the Route 2A alignment and a lawful replacement for JFK Street through-trucks; assess turning movements, capacity and local access before a closure pilot.
+3. **Try the buses.** Run the 66, 86 and 109 through the tunnel before closing anything.
+4. **Close on summer weekends,** and count the same streets again.
+5. **Consider weekdays** only if the turnaround and the small streets hold up.
 
 ## Open questions
 
 - Which piece is worth testing first: the Brattle Street block, the bus change or a weekend closure?
 - Can the City share signal timings for the turnaround, and any newer counts?
 - Who at the MBTA can say whether the tunnel has room?
+- What Route 2A realignment or other approval path would MassDOT consider, and which existing truck corridors can accommodate diversion from JFK Street?
 
 ## How far to trust it
 
@@ -80,7 +93,7 @@ This scenario covers a larger area. Its estimate for the Brattle Street block al
 - The model comes within about 5% of a typical count it was fitted to. When recent counts were hidden from it, it missed them by about 25%. Expect errors at least that large on streets with no recent count, including Hawthorn.
 - The sensor's northbound readings are erratic. That is why the total through the Square is a range.
 - The 12 older counts were cut by 30%, because traffic fell 20 to 38% at the four places with both old and new counts.
-- Signals, queues, walking and cycling are not modeled.
+- Signals, queues, walking and cycling are not modeled. Trucks are not routed separately; the general-traffic flows cannot be treated as feasible legal truck routes.
 - The figures assume every driver still makes the trip. If 15% of the trips through the Square stopped, total driving time in the area would end slightly below today's.
 
 ## Sources and files
@@ -89,6 +102,7 @@ This scenario covers a larger area. Its estimate for the Brattle Street block al
 - [flows.csv](flows.csv) has modeled traffic by street, option and peak. The Scenario column above is `outline_buses_in_tunnel`. [counts.csv](counts.csv) has the counts used and what the model gives at each one.
 - Buildings, streets and trees come from Open Cambridge at commit `7ff3d5c`, snapshot `cambridge-2026-12-23`. The road network is from [Overture Maps](https://overturemaps.org), December 2026, © OpenStreetMap contributors.
 - Counts come from [City traffic sensors](https://data.cambridgema.gov/d/jwtp-n65u) (September and October 2026), the [Mount Auburn Street](https://www.cambridgema.gov/-/media/Files/Traffic/2019innermtauburnproject/mountauburnstreet_postimplementationanalysis.pdf) (2022), [Garden Street](https://www.cambridgema.gov/-/media/files/traffic/2022/gardenst/postinstallationdata/033023gardenstreetsafetyimprovementprojcetlocaltrafficanalysis.pdf) (2023) and [Quincy and Kirkland](https://www.cambridgema.gov/-/media/Files/Traffic/2025projects/quincykirkland/Data/240365cambridgetmc.pdf) (2024) studies, an [older City table](https://www.cambridgema.gov/~/media/files/traffic/atr_4_6_15.pdf) and the MassDOT road inventory.
+- Freight and numbered-route constraints checked December 25, 2026 against the MassDOT road inventory, Cambridge truck route list, January 2026 Massachusetts MUTCD amendments section 2B.45 (pp. 2-11–2-12), M.G.L. c. 85 § 2 and DCR river-road restrictions linked above. Road inventory fields checked: ROUTE_SYSTEM, ROUTE_NUMBER, JURISDICTN, TRUCK_RTE and T_EXC_TYPE for the Harvard Square area. Inventory designations are not route approvals or field surveys.
 - The model and this summary were made with Claude, an AI assistant. A separate arithmetic check with ChatGPT independently reproduced the 4.9% in-sample median error and approximately 25% median held-out error from the exported figures, and corroborated several City sensor counts. The package does not include executable assignment/calibration code, origin–destination matrices or unrounded full model outputs; the scenario delay estimate has not been independently rerun. No traffic engineer has reviewed them.
 
 The map is an AI-assisted scenario illustration by the contributor, derived from the Open Cambridge scene at the cited snapshot, public Overture/OSM road data, and modeled flows. Color and route overlays are estimates, not evidence of actual traffic or a confirmed bus alignment. Credit: Cambridge parcel atlas contributors (MIT license), Overture Maps and © OpenStreetMap contributors.
